@@ -1,35 +1,24 @@
-# Hi, I'm Johan 👋
+# Johan Olberg — Software Developer
 
-I'm a developer based in the UK who enjoys building things, exploring ideas, and finding creative ways to solve problems.
+UK-based software developer with eight years of commercial development experience (2008–2016) in C#, ASP.NET and business applications, now building modern .NET and TypeScript systems.
 
-I've worked with software development for years, and what I enjoy most is the process of turning an idea into something real — from figuring out how it should work to actually building it.
+## Selected projects
 
-I'm currently focused on **React, TypeScript, Node.js, and React Native**, working on web and mobile projects.
+| Project | Scope | Technologies | Status |
+|---|---|---|---|
+| [ArchType](https://github.com/JohanOlberg/blog-monorepo) · [Live blog](https://archtype-blog.vercel.app/) | Publishing platform, CMS and REST API | React, TypeScript, Fastify, Prisma, PostgreSQL | Public blog published; ongoing development |
+| [MultiCommerce](https://github.com/JohanOlberg/multicommerce) | Reusable e-commerce solution for independent retailers | C#, .NET, ASP.NET Core, xUnit | Active development |
+| [Team Connection](https://github.com/JohanOlberg/team-connection) | Operational communication and acknowledgment workflows | C#, ASP.NET Core | Initial implementation |
 
-### 🚀 What I'm working on
+## Technical focus
 
-- **[ArchType](https://github.com/JohanOlberg/blog-monorepo)** — A full-stack blogging and content management platform.
-- **ArchType Mobile** — Bringing the ArchType experience to mobile with React Native.
+- **Backend:** C#, ASP.NET Core, .NET, Node.js, Fastify, REST APIs, SQL, PostgreSQL, Prisma
+- **Frontend:** React, TypeScript, JavaScript, HTML, CSS, Vite
+- **Engineering:** domain modeling, layered architecture, dependency inversion, Git, automated testing (xUnit, Vitest)
+- **Mobile:** React Native and Expo (ArchType mobile client in development)
 
-### 💡 Ideas & experiments
+Currently focused on developing MultiCommerce and modern .NET skills, with experience building business applications and training colleagues in operational environments.
 
-I always have a few ideas waiting to be explored.
+Open to software development opportunities in the UK. Right to work without sponsorship.
 
-Some come from everyday problems, others from personal interests — like music, writing stories, or simply wondering, *"What if I built something that does this?"*
-
-I keep a backlog of these ideas and use my spare time to experiment, learn new technologies, and gradually bring them to life.
-
-### 🛠️ Tech I work with
-
-**Frontend:** React · TypeScript · JavaScript · HTML · CSS
-
-**Backend:** Node.js · Fastify · Prisma · PostgreSQL
-
-**Mobile:** React Native · Expo
-
-**Tools:** Git · GitHub · Vite · Turborepo
-
----
-
-*Always learning, always building.*
-- LinkedIn: https://www.linkedin.com/in/johan-olberg
+[LinkedIn](https://www.linkedin.com/in/johan-olberg/) · [GitHub](https://github.com/JohanOlberg)
